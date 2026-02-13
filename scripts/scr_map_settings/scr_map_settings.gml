@@ -154,5 +154,35 @@ function scr_map_settings(argument0)
 			global.SHOW_TIMER = false
 		}
 		break
+		case rm_general2:
+		{
+			func_switchmusic(sfx_mu_marshmallowMartian)
+			global.OUT_OF_BOUNDS_MEASURE = "wrap"
+		}
+		break
+		case rm_rosieflashback1:
+		{
+			func_switchmusic(sfx_mu_thisIsForYou)
+			global.OUT_OF_BOUNDS_MEASURE = "respawn"
+		}
+		break
+		case rm_rosieflashback2:
+		{
+			func_switchmusic(sfx_mu_thisIsForYou)
+			global.OUT_OF_BOUNDS_MEASURE = "respawn"
+		}
+		break
+		case rm_general2_1:
+		{
+			func_switchmusic(sfx_mu_marshmallowMartian)
+			global.OUT_OF_BOUNDS_MEASURE = "wrap"
+		}
+		break
+		case rm_general1:
+		{
+			func_switchmusic(sfx_mu_deerSleighbells)
+			global.OUT_OF_BOUNDS_MEASURE = "respawn"
+		}
+		break
 	}
 }

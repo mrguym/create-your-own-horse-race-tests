@@ -48,6 +48,7 @@ if place_meeting(x,y,obj_horseparent)
 	//show_debug_message("stuck inside horse, performing anti collision clip")
 	func_anticollisionclipping(obj_horseparent)
 }
+<<<<<<< Updated upstream
 if func_placemeetingpath(x+hsp,y+vsp,obj_mapparent)
 {
 	//var _collidingobject = instance_place(x+hsp,y+vsp,obj_mapparent)
@@ -59,6 +60,17 @@ if func_placemeetingpath(x+hsp,y+vsp,obj_horseparent)
 {
 	// _collidingobject = instance_place(x+sign(hsp),y+sign(vsp),obj_horseparent)
 	var _collidingobject = func_instanceplacepath(x+hsp,y+vsp,obj_horseparent)
+=======
+if place_meeting(x+hsp,y+vsp,obj_mapparent)
+{
+	var _collidingobject = instance_place(x+hsp,y+vsp,obj_mapparent)
+	func_performknockback(_collidingobject)
+}
+
+if place_meeting(x+hsp,y+vsp,obj_horseparent)
+{
+	var _collidingobject = instance_place(x+hsp,y+vsp,obj_horseparent)
+>>>>>>> Stashed changes
 	func_performknockback(_collidingobject)
 }
 if place_meeting(x,y,obj_goal) && global.REMAINING_WIN_SLOTS > 0 && global.GAME_STATE = "normal"

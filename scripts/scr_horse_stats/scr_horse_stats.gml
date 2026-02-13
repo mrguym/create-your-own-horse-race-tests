@@ -764,5 +764,310 @@ function scr_horse_stats(_givenidentity,_room=room)
 			jinglelength = func_secondstoframes(6.6)
 		}
 		break
+		case "Raining Roses":
+		{
+			knockbackresistance = -1
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(168,34,50)
+			winsprite = spr_horse_rainingRoses_win
+			losesprite = spr_horse_rainingRoses_lose
+			portraitsprite = spr_horseportrait_rainingRoses
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_rainingRoses
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(4.2)
+		}
+		break
+		case "Hell's Bells":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(206,88,112)
+			winsprite = spr_horse_hellsBells_win
+			losesprite = spr_horse_hellsBells_lose
+			portraitsprite = spr_horseportrait_hellsBells
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_hellsBells
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(6.32)
+		}
+		break
+		case "Glaring Gramophone":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(158,117,131)
+			winsprite = spr_horse_glaringGramophone_win
+			losesprite = spr_horse_glaringGramophone_lose
+			portraitsprite = spr_horseportrait_glaringGramophone
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_glaringGramophone
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(4.7)
+		}
+		break
+		case "Blacker Than Sabbath":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(46,36,38)
+			winsprite = spr_horse_blackerThanSabbath_win
+			losesprite = -1
+			portraitsprite = spr_horseportrait_blackerThanSabbath
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_blackerThanSabbath
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(6.19)
+		}
+		break
+		case "Boiling Bullfrogs":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(155,26,10)
+			winsprite = spr_horse_boilingBullfrogs_win
+			losesprite = spr_horse_boilingBullfrogs_lose
+			portraitsprite = spr_horseportrait_boilingBullfrogs
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_boilingBullfrogs
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(10.41)
+		}
+		break
+		case "Genetic Hooligan":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(97,33,73)
+			winsprite = spr_horse_geneticHooligan_win
+			losesprite = -1
+			portraitsprite = spr_horseportrait_geneticHooligan
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_geneticHooligan
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(6.92)
+		}
+		break
+		case "Hanahaki Lungbreak":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(87,28,52)
+			winsprite = spr_horse_hanahakiLungbreak_win
+			losesprite = -1
+			portraitsprite = spr_horseportrait_hanahakiLungbreak
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_hanahakiLungbreak
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(5.45)
+		}
+		break
+		case "Dead Ringer":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(87,64,71)
+			winsprite = spr_horse_deadRinger_win
+			losesprite = spr_horse_deadRinger_lose
+			portraitsprite = spr_horseportrait_deadRinger
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_deadRinger
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(5.26)
+		}
+		break
+		case "babyrosie":
+		{
+			knockbackresistance = -1
+			defaultmovespeed = 0.5
+			maxacceleration = 2
+			overtimemaxacceleration = 3
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(168,34,50)
+			winsprite = spr_horse_rainingRoses_baby_win
+			losesprite = spr_horse_rainingRoses_baby_lose
+			portraitsprite = spr_horseportrait_rainingRoses_baby
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_rainingRoses
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(4.2)
+			winname = "Raining Roses"
+		}
+		break
+		case "Unearthly Psilocybin":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(204,76,176)
+			winsprite = spr_horse_unearthlyPsilocybin_win
+			losesprite = spr_horse_unearthlyPsilocybin_lose
+			portraitsprite = spr_horseportrait_unearthlyPsilocybin
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_unearthlyPsilocybin
+			winsound = sfx_goathorse
+			jinglelength = func_secondstoframes(8.57)
+		}
+		break
+		case "Ube Stained Redolence":
+		{
+			knockbackintensity = 2
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(102,51,153)
+			winsprite = spr_horse_ubeStainedRedolence_win
+			losesprite = spr_horse_ubeStainedRedolence_lose
+			portraitsprite = spr_horseportrait_ubeStainedRedolence
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_ubeStainedRedolence
+			jinglelength = func_secondstoframes(2.82)
+		}
+		break
+		case "Calcul8or":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(164,227,217)
+			winsprite = spr_horse_calcul8or_win
+			losesprite = spr_horse_calcul8or_lose
+			portraitsprite = spr_horseportrait_calcul8or
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_calcul8or
+			jinglelength = func_secondstoframes(7.14)
+		}
+		break
+		case "Kaleidoscope Shoeshine":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(34,111,227)
+			winsprite = spr_horse_kaleidoscopeShoeshine_win
+			losesprite = spr_horse_kaleidoscopeShoeshine_lose
+			portraitsprite = spr_horseportrait_kaleidoscopeShoeshine
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_kaleidoscopeShoeshine
+			jinglelength = func_secondstoframes(7.14)
+		}
+		break
+		case "Axinite Dreamland":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(179,55,19)
+			winsprite = spr_horse_axiniteDreamland_win
+			losesprite = spr_horse_axiniteDreamland_lose
+			portraitsprite = spr_horseportrait_axiniteDreamland
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_axiniteDreamland
+			jinglelength = func_secondstoframes(4.00)
+		}
+		break
+		case "Binate Chromatism":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(139,162,174)
+			winsprite = spr_horse_binateChromatism_win
+			losesprite = spr_horse_binateChromatism_lose
+			portraitsprite = spr_horseportrait_binateChromatism
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_binateChromatism
+			jinglelength = func_secondstoframes(4.67)
+		}
+		break
+		case "Tooth Paste Video Games":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(239,150,179)
+			winsprite = spr_horse_toothPasteVideoGames_win
+			losesprite = spr_horse_toothPasteVideoGames_lose
+			portraitsprite = spr_horseportrait_toothPasteVideoGames
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_toothPasteVideoGames
+			jinglelength = func_secondstoframes(8.22)
+		}
+		break
+		case "Riveting Flash":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(25,163,44)
+			winsprite = spr_horse_rivetingFlash_win
+			losesprite = spr_horse_rivetingFlash_lose
+			portraitsprite = spr_horseportrait_rivetingFlash
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_rivetingFlash
+			jinglelength = func_secondstoframes(6.74)
+		}
+		break
+		case "Tree Line":
+		{
+			eyeframeamount = 8
+			spritemergedwitheyedirection = true
+			eyedirectionsmoveclockwise = true
+			firsteyeframe = 2
+			hasdasheffect = false
+			bodycolor = make_color_rgb(17,56,19)
+			winsprite = spr_horse_treeLine_win
+			losesprite = spr_horse_treeLine_lose
+			portraitsprite = spr_horseportrait_treeLine
+			portraitbgsprite = spr_lhWinscreen
+			winjingle = sfx_winjingle_treeLine
+			jinglelength = func_secondstoframes(8.89)
+		}
+		break
 	}
 }

@@ -3,7 +3,7 @@
 draw_self()
 draw_set_halign(fa_center)
 draw_set_valign(fa_top)
-draw_set_color(c_yellow)
+draw_set_color(c_white)
 draw_set_font(fnt_comicsans)
 /*
 switch winplacement
@@ -30,8 +30,8 @@ switch winplacement
 	break
 }
 */
-func_draw_text_ext_transformed_outline(x,y+16,func_getplacementstring(winplacement),22,500,1,1,0,c_yellow,c_black,1)
-func_draw_text_ext_transformed_outline(x,y+32,wintimetext,22,500,1,1,0,c_yellow,c_black,1)
+func_draw_text_ext_transformed_outline(x,y+16,func_getplacementstring(winplacement),22,500,1,1,0,c_white,c_black,1)
+func_draw_text_ext_transformed_outline(x,y+32,wintimetext,22,500,1,1,0,c_white,c_black,1)
 draw_set_color(c_white)
 
 

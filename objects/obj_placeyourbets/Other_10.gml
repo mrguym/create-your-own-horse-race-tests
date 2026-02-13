@@ -44,7 +44,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_ten,10,false)
-				image_index = 0
+				image_index = 1
 			}
 			break
 		}
@@ -57,7 +57,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_nine,10,false)
-				image_index = 1
+				image_index = 2
 			}
 			break
 		}
@@ -70,7 +70,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_eight,10,false)
-				image_index = 2
+				image_index = 3
 			}
 			break
 		}
@@ -83,7 +83,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_seven,10,false)
-				image_index = 3
+				image_index = 4
 			}
 			break
 		}
@@ -96,7 +96,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_six,10,false)
-				image_index = 4
+				image_index = 5
 			}
 			break
 		}
@@ -109,7 +109,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_five,10,false)
-				image_index = 5
+				image_index = 6
 			}
 			break
 		}
@@ -122,7 +122,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_four,10,false)
-				image_index = 6
+				image_index = 7
 			}
 			break
 		}
@@ -135,7 +135,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_three,10,false)
-				image_index = 7
+				image_index = 8
 			}
 			break
 		}
@@ -148,7 +148,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_two,10,false)
-				image_index = 8
+				image_index = 9
 			}
 			break
 		}
@@ -161,7 +161,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_one,10,false)
-				image_index = 9
+				image_index = 10
 			}
 			break
 		}
@@ -174,7 +174,7 @@ switch obj_system.introcountdown
 			case "normal":
 			{
 				audio_play_sound(sfx_pyb_go,10,false)
-				image_index = 10
+				image_index = 11
 			}
 			break
 		}
