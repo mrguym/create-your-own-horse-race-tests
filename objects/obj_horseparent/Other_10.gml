@@ -51,6 +51,7 @@ if place_meeting(x,y,obj_horseparent)
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 if func_placemeetingpath(x+hsp,y+vsp,obj_mapparent)
 {
 	//var _collidingobject = instance_place(x+hsp,y+vsp,obj_mapparent)
@@ -62,6 +63,17 @@ if func_placemeetingpath(x+hsp,y+vsp,obj_horseparent)
 {
 	// _collidingobject = instance_place(x+sign(hsp),y+sign(vsp),obj_horseparent)
 	var _collidingobject = func_instanceplacepath(x+hsp,y+vsp,obj_horseparent)
+=======
+if place_meeting(x+hsp,y+vsp,obj_mapparent)
+{
+	var _collidingobject = instance_place(x+hsp,y+vsp,obj_mapparent)
+	func_performknockback(_collidingobject)
+}
+
+if place_meeting(x+hsp,y+vsp,obj_horseparent)
+{
+	var _collidingobject = instance_place(x+hsp,y+vsp,obj_horseparent)
+>>>>>>> Stashed changes
 =======
 if place_meeting(x+hsp,y+vsp,obj_mapparent)
 {
